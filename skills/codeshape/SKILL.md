@@ -1,6 +1,6 @@
 ---
 name: codeshape
-description: Reshape dense prose into code-shaped reading: one idea per line, clauses indented by depth, keywords and negations flagged so the eye finds them. Use when Evan asks to codeshape a passage, or when a long wall of prose needs to be made scannable in chat. In plain text, bold carries emphasis and italics carry negations in place of the app's colors.
+description: "Reshape dense prose into code-shaped reading: one idea per line, clauses indented by depth, keywords and negations flagged so the eye finds them. Use when the user asks to codeshape a passage, or when a long wall of prose needs to be made scannable in chat. In plain text, bold carries emphasis and italics carry negations in place of the app's colors."
 ---
 
 # codeshape
@@ -12,14 +12,14 @@ fixed. Every word of the source appears exactly once, punctuation attached.
 
 ## When to use it
 
-- Evan asks to codeshape a passage, a message, or a document.
+- The user asks to codeshape a passage, a message, or a document.
 - A long wall of prose needs to be scannable in chat.
 - Do not apply it unasked to ordinary replies. It is a rendering, not a
   default voice.
 
 ## The reshape
 
-Work in this order. Line width is 56 characters unless Evan picks Narrow
+Work in this order. Line width is 56 characters unless the user picks Narrow
 (40) or Wide (76).
 
 1. **Split into paragraphs** on blank lines. Keep lists and headings intact.
