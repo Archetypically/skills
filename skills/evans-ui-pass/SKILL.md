@@ -1,6 +1,6 @@
 ---
 name: evans-ui-pass
-description: Evan's UI pass — the design iteration method distilled from his corrections across web builds. Use on any UI build, edit, or design review for Evan: run the installed skills for real, apply his taste rules (real photography over drawn scenes, system light/dark, mostly-opaque frosted panes, no slop tells, strict hierarchy, disciplined color language), verify with measured contrast and the Hallmark audit gate, report per skill, and distill new nudges back into this skill in the same pass.
+description: "Evan's UI pass — the design iteration method distilled from his corrections across web builds. Use on any UI build, edit, or design review for Evan: run the installed skills for real, apply his taste rules (real photography over drawn scenes, system light/dark, mostly-opaque frosted panes, no slop tells, strict hierarchy, disciplined color language), verify with measured contrast and the Hallmark audit gate, report per skill, and distill new nudges back into this skill in the same pass."
 ---
 
 # Evan's UI pass
